@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Biglietto del Treno</title>
+	<style>
+		* {
+			box-sizing: border-box;
+			margin: 0;
+			padding: 0;
+		}
+
+		body {
+			background: #222;
+			color: #FFF;
+			font-family: sans-serif;
+			padding: 1rem;
+		}
+
+		#tariffa-base { text-decoration: line-through; }
+	</style>
+</head>
+
+<body>
+
+	<form>
+		<input type="number" name="distance" id="distance">
+		<select name="age" id="age">
+			<option value="" disabled selected>Seleziona qualcosa</option>
+			<option value="junior">Minorenne (&lt;18)</option>
+			<option value="standard">Adulto (&gt;18 & &lt;65)</option>
+			<option value="silver">Senior (&gt;65)</option>
+		</select>
+		<button id="btnSubmit">Calcola costo</button>
+		<button id="btnReset">Reset</button>
+	</form>
+
+	<p id="tariffa-base"></p>
+	<p id="sconto"></p>
+	<p id="tariffa-scontata"></p>
+
+	<script src="main.js"></script>
+</body>
+
+</html>
